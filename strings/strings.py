@@ -100,3 +100,8 @@ for i in strings:
    new_char += chr(random.randint(0,255))
 print(new_char)
 
+# Find first occurrence of a character.
+# Find last occurrence of a character.
+# Count digits in a string.
+# Count special characters in a string.
+# Toggle case of each letter in a string.
