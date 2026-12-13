@@ -75,3 +75,16 @@ k = 2
 k = k % len(list_3)
 rotated_list = list_3[-k:] + list_3[:-k]
 print(rotated_list)
+
+# Check if a list is a palindrome.
+
+rev = [1,2,2,3,2,1]
+new = []
+for i in rev:
+   new.insert(0,i)
+if new == rev:
+   print("Palindrome")
+else:
+   print("Not Palindrome")
+
+
